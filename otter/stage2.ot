@@ -1,0 +1,14 @@
+# Stage-2 loader in OtterLang
+# This is the actual OtterLang code that the UEFI stub will call.
+
+pub fn otter_main() -> int:
+    # Basic startup message from Otter
+    print("Hello from OtterLang stage-2 loader!")
+    let numbers = [1, 2, 3]
+    let sum = 0
+    for n in numbers:
+        sum += n
+    print(f"Computed sum in Otter: {sum}")
+
+    # Return status code to the C/UEFI stub
+    return 0
